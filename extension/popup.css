@@ -1,0 +1,29 @@
+body{
+  width:280px;
+  font-family: Arial;
+  padding:12px;
+}
+
+input{
+  width:100%;
+  margin:4px 0;
+  padding:6px;
+}
+
+button{
+  width:100%;
+  padding:7px;
+  margin-top:5px;
+  border:none;
+  background:#4CAF50;
+  color:white;
+  cursor:pointer;
+}
+
+.hidden{
+  display:none;
+}
+
+ul{
+  padding-left:15px;
+}

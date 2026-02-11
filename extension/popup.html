@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Productivity Tracker</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+
+  <h2>⚡ Productivity Tracker</h2>
+
+  <!-- LOGIN -->
+  <div id="authSection">
+    <input id="email" placeholder="Email">
+    <input id="password" type="password" placeholder="Password">
+    <button id="loginBtn">Login</button>
+    <button id="registerBtn">Register</button>
+  </div>
+
+  <!-- DASHBOARD -->
+  <div id="dashboard" class="hidden">
+
+    <h3>Add Blocked Site</h3>
+    <input id="siteInput" placeholder="example.com">
+    <button id="addSite">Block Site</button>
+
+    <h3>Blocked Sites</h3>
+    <ul id="blockedList"></ul>
+
+    <button id="reportBtn">Today's Report</button>
+    <div id="report"></div>
+
+    <button id="logoutBtn">Logout</button>
+
+  </div>
+
+<script src="popup.js"></script>
+</body>
+</html>
